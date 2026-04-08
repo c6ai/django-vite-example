@@ -5,6 +5,6 @@
     "prod": "vite build"
   },
   "devDependencies": {
-    "vite": "^2.3.7"
+    "vite": "^6.4.2"
   }
 }
